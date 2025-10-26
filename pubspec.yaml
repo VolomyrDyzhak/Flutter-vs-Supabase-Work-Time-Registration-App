@@ -1,0 +1,31 @@
+name: registros_empleados
+description: "Mobile app for tracking employee work schedules and attendance."
+publish_to: 'Volodymyr Dyzhak'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_screenutil: ^5.9.3
+  image_picker: ^1.2.0
+  shared_preferences: ^2.5.3
+  supabase_flutter: ^2.10.3
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/origenLogo.jpg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
